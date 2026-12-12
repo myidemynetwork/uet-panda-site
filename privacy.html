@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UET Panda · Privacy Policy</title>
+<style>
+  :root { --primary:#C2410C; --bg:#FFFBF7; --text:#1C1917; --muted:#57534E; --border:#E7E5E4; --chip:#FFEDD5; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--text);
+         font: 16px/1.65 "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 760px; margin: 0 auto; padding: 32px 20px 64px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom: 8px; }
+  header img { width:56px; height:56px; border-radius:16px; }
+  h1 { font-size: 28px; margin: 0; }
+  h2 { font-size: 20px; margin: 32px 0 8px; }
+  p, li { color: var(--text); }
+  .muted { color: var(--muted); }
+  table { width:100%; border-collapse: collapse; margin: 8px 0; font-size: 15px; }
+  th, td { text-align:left; vertical-align: top; padding: 10px 12px; border-bottom: 1px solid var(--border); }
+  th { background: var(--chip); }
+  .card { background:#fff; border:1px solid var(--border); border-radius: 20px; padding: 16px 20px; }
+  a { color: var(--primary); }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <img src="icon.png" alt="">
+    <h1>UET Panda · Privacy Policy</h1>
+  </header>
+  <p class="muted">Last updated: 12 December 2026</p>
+
+  <p>UET Panda is a food-ordering app for students of UET Taxila. It lists food shops outside Gate 2,
+    lets you place an order, and sends the order to the shop, which delivers it itself. This page explains
+    what information the app collects, why, who can see it, and how to have it deleted.</p>
+
+  <h2>What we collect and why</h2>
+  <table>
+    <tr><th>Information</th><th>Why</th><th>Who can see it</th></tr>
+    <tr><td>Your Google account name and email (from Google sign-in)</td>
+        <td>To create your account and sign you in</td><td>You and the UET Panda admins</td></tr>
+    <tr><td>Name, phone number and hostel you enter</td>
+        <td>So the shop knows who the order is for and can call you during delivery</td>
+        <td>You, the shop you order from, admins</td></tr>
+    <tr><td>Your location (GPS), only when you place an order and allow it</td>
+        <td>So the rider can find you; saved with that order as a map link</td>
+        <td>You, that shop, admins</td></tr>
+    <tr><td>Orders: items, prices, notes, payment method, status and times</td>
+        <td>To deliver the order, show your order history and handle problems</td>
+        <td>You, that shop, admins</td></tr>
+    <tr><td>For online payments: the transaction ID and the payment screenshot you upload</td>
+        <td>So the shop can confirm it received your Easypaisa/JazzCash payment</td>
+        <td>You, that shop, admins. Screenshots are deleted automatically after 60 days.</td></tr>
+    <tr><td>Complaints you send ("Problem with this order?")</td>
+        <td>So our team can help you</td><td>You and admins</td></tr>
+    <tr><td>A device token for notifications</td>
+        <td>To send you order updates (and new-order alerts to shops)</td><td>Only used by our servers</td></tr>
+  </table>
+
+  <p>We do <strong>not</strong> collect your contacts, photos (other than the screenshot you choose),
+    or your location in the background. We do not show ads, and we do not sell or rent your information
+    to anyone.</p>
+
+  <h2>Payments</h2>
+  <p>UET Panda does not handle money. You pay the shop directly in cash or with your own Easypaisa/JazzCash
+    app. We never ask for or store your wallet PIN, card number or bank details.</p>
+
+  <h2>Services we use</h2>
+  <ul>
+    <li><strong>Supabase</strong> stores the app's data and files and runs the sign-in.</li>
+    <li><strong>Google</strong> provides Google sign-in and Firebase Cloud Messaging (push notifications).</li>
+  </ul>
+  <p>Information is sent over encrypted connections (HTTPS). Access inside the database is restricted
+    so that students see only their own orders and each shop sees only its own orders.</p>
+
+  <h2>How long we keep it</h2>
+  <ul>
+    <li>Payment screenshots: deleted automatically after 60 days.</li>
+    <li>Account and order records: kept while your account exists, because shops and our team need order
+      records to resolve problems and settle accounts.</li>
+  </ul>
+
+  <h2 id="delete">Deleting your account and data</h2>
+  <div class="card">
+    <p><strong>In the app:</strong> open <em>My account</em> and tap <em>Delete my account</em>.</p>
+    <p><strong>Without the app:</strong> email
+      <a href="mailto:uetpanda.support@gmail.com?subject=Delete%20my%20UET%20Panda%20account">uetpanda.support@gmail.com</a>
+      from the Gmail you use in the app, with the subject "Delete my UET Panda account".</p>
+    <p>We delete your profile (name, phone, hostel, email), device tokens and payment screenshots within
+      30 days. Past orders are kept without your name and phone number, only as anonymous records the
+      shops need for their accounts.</p>
+  </div>
+
+  <h2>Children</h2>
+  <p>UET Panda is meant for university students and is not directed at children under 13.</p>
+
+  <h2>Changes</h2>
+  <p>If this policy changes, we will update this page and the date at the top.</p>
+
+  <h2>Contact</h2>
+  <p>Questions? Email <a href="mailto:uetpanda.support@gmail.com">uetpanda.support@gmail.com</a>.</p>
+</main>
+</body>
+</html>
